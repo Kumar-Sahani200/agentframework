@@ -24,18 +24,18 @@ async def main() -> None:
 
     session = agent.create_session()
 
-    result = await agent.run(
-        "My name is Alice and I love hiking.",
-        session=session,
-    )
-    print(f"Agent: {result}\n")
-
-    result = await agent.run(
-        "What do you remember about me?",
-        session=session,
-    )
-    print(f"Agent: {result}")
-
+    print("Agent: Hello! I'm here to chat. (Type 'exit' to end)")
+    while True:
+        user_input = input("You: ")
+        if user_input.strip().lower() == 'exit':
+            print("Exiting...")
+            break
+        
+        result = await agent.run(
+            user_input,
+            session=session,
+        )
+        print(f"Agent: {result}\n")
 
 if __name__ == "__main__":
     asyncio.run(main())
