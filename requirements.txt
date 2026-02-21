@@ -2,3 +2,4 @@ agent-framework
 azure-identity
 python-dotenv
 groq
+agent-framework-devui 

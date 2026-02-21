@@ -251,6 +251,7 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "agent-framework" },
+    { name = "agent-framework-devui" },
     { name = "azure-identity" },
     { name = "groq" },
     { name = "python-dotenv" },
@@ -259,6 +260,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "agent-framework", specifier = ">=1.0.0rc1" },
+    { name = "agent-framework-devui", specifier = ">=1.0.0b260219" },
     { name = "azure-identity", specifier = ">=1.26.0b2" },
     { name = "groq", specifier = ">=1.0.0" },
     { name = "python-dotenv", specifier = ">=1.2.1" },
